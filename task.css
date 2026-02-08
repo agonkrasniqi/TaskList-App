@@ -1,0 +1,145 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background: linear-gradient(to right,#000,#cecfd0, #000);
+    display: flex;
+    justify-content: center;
+    padding: 300px;
+    margin: auto;
+}
+
+
+.tasks {
+    background: linear-gradient(to right,#cecfd0,#000, #cecfd0);
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    
+}
+h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #cecfd0;
+}
+
+input[type="text"] {
+      width: 50%;
+      padding: 10px;
+      margin-left: 10%;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      box-sizing: border-box;
+    }
+
+    button {
+      font-weight: bold;
+      padding: 10px 15px;
+      color: #000;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 20%;
+      margin-bottom: 20px;
+      
+  
+    }
+
+    button:hover {
+      background: linear-gradient(to right, #cecfd0,#000, #cecfd0);
+      color: #cecfd0;
+    }
+
+    ol {
+      margin-left: 5%;
+      
+    }
+
+    li {
+      width: 100%;
+      animation: fadeIn 0.5s ease backwards;
+      color: #cecfd0;
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+
+.delete-btn {
+      font-weight: bold;
+      color: #000;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 22%;
+      margin-bottom: 20px;
+      margin-right: 21% ;
+}
+  
+
+    /* Tablet view: screens up to 900px */
+@media (max-width: 900px) {
+  body {
+    padding: 100px 20px;
+  }
+
+  .tasks {
+    padding: 20px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  button {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  ol {
+    margin-left: 0;
+  }
+
+  li {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+/* Mobile view: screens up to 600px */
+@media (max-width: 600px) {
+  body {
+    padding: 50px 10px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  input[type="text"] {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .delete-btn {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+}
